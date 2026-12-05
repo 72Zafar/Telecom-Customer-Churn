@@ -1,7 +1,9 @@
 # Telecom-Customer-Churn-Prediction
 
 
-# **🚀 End-to-End MLOps Project – Production-Grade ML Pipeline**
+# **Problem Statament**
+*A machine learning project that predicts whether a telecom customer is likely to leave or continue using the service based on their demographics, subscription details, service usage, and billing information. The goal is to help identify customers at risk of leaving and support better customer retention decisions.*
+
 
 This repository contains a fully modular, enterprise-grade **MLOps architecture** demonstrating industry-standard practices for building, training, deploying, and maintaining Machine Learning systems.
 
